@@ -1,9 +1,15 @@
-import DummyCompo from "./DummyCompo"
+import DummyCompo from "./assets/Dummycompo.jsx"
+
 function App() {
-  return (
- <DummyCompo />
-  )
+    const myName='bhuvana'
+    return (
+        <>
+        {}
+        <h1>hello wolrd|vite-{myName}</h1>
+        <p>hey its a paragarpah</p>
+        </>
+
+    )
 }
+
 export default App
-
-
